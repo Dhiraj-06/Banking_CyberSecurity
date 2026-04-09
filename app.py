@@ -29,7 +29,7 @@ action_encoder = joblib.load("action_encoder.pkl")
 logtype_encoder = joblib.load("logtype_encoder.pkl")
 
 # -------------------- GEMINI SETUP --------------------
-genai.configure(api_key="AIzaSyDr0-gCmwORya18RIEfBS_fyrEkaMgDyzE")
+genai.configure(api_key="gemini-api-key")
 llm = genai.GenerativeModel("gemini-2.5-flash")
 
 # -------------------- SAFE ENCODING --------------------
