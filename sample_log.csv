@@ -1,0 +1,6 @@
+bytes_transferred,protocol,action,log_type
+500,HTTP,allowed,web
+600,HTTP,allowed,web
+700,HTTP,allowed,web
+80000,FTP,blocked,network
+120000,SSH,blocked,system
